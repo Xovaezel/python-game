@@ -12,7 +12,7 @@ def guessing_game():
         try:
             # Get the player's guess
             guess = int(input("Take a guess: "))
-            attempts += 1
+            attempts += 1 attempts
             
             # Check the guess against the secret number
             if guess < secret_number:
