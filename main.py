@@ -15,3 +15,8 @@ def run_cmd(user_input):
 # B307: use of eval
 def compute(expr):
     return eval(expr)
+
+def add(a: int, b: int) -> int:
+    return a + b
+
+result: str = add(1, 2)
