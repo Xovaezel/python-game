@@ -1,5 +1,6 @@
 import subprocess
 import hashlib
+import sys  # F401: unused import -> ruff
 
 # B105: hardcoded password string
 PASSWORD = "supersecret123"
